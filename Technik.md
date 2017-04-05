@@ -1,7 +1,7 @@
 Die missionsübergreifende Persistenz wird von [grad-persistence](https://github.com/gruppe-adler/grad-persistence) sicher gestellt.
 
 ## Spieler
-Spieler werden beim Einloggen automatisch geladen und bei Missionsende sowie beim Ausloggen automatisch gespeichert.
+Spieler werden beim Einloggen automatisch geladen und beim Ausloggen automatisch und bei Missionsende **manuell** vom Missionsadmin gespeichert.
 
 Gespeichert wird:
 * Equipment
