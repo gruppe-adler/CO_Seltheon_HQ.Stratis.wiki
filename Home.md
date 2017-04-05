@@ -2,5 +2,5 @@ Seltheon ist ein internationales Sicherheitsunternehmen mit Spezialisierung auf 
 
 ## Bilder
 
-**[HQ|Hauptquartier] auf Stratis:**
+**[[HQ|Hauptquartier]] auf Stratis:**
 ![](http://i.imgur.com/g200v6l.jpg)
