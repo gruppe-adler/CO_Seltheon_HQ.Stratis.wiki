@@ -1,1 +1,1 @@
-Welcome to the CO_Seltheon_HQ.Stratis wiki!
+Seltheon ist ein internationales Sicherheitsunternehmen mit Spezialisierung auf Personen-, Konvoi- und Objektschutz in Krisengebieten.
