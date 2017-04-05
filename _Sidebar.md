@@ -6,4 +6,4 @@ Seltheon
 * [[Home]]
 * [[Technik]]
 * [[Hauptquartier]]
-* [[FOB-Garmsar|FOB Garmsar, Takistan]]
+* [[FOB Garmsar, Takistan|FOB-Garmsar]]
