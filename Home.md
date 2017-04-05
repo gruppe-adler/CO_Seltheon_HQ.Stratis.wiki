@@ -1,4 +1,4 @@
-![](http://i.imgur.com/2KVYXrA.png)
+## ![](http://i.imgur.com/2KVYXrA.png)
 
 Seltheon ist ein internationales Sicherheitsunternehmen mit Spezialisierung auf Personen-, Konvoi- und Objektschutz in Krisengebieten.
 
